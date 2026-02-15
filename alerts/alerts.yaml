@@ -1,0 +1,14 @@
+alerts:
+  - name: high-cpu-vm
+    signal: Percentage CPU
+    threshold: 85
+    operator: GreaterThan
+    window: PT5M
+    frequency: PT1M
+
+  - name: heartbeat-missing
+    signal: Heartbeat
+    threshold: 0
+    operator: LessThan
+    window: PT10M
+    frequency: PT5M
